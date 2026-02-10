@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 7 - Estación de Peaje</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f4f4; }
+        form { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); max-width: 600px; margin: auto; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input { width: 100%; padding: 8px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px; }
+        button { background: #28a745; color: white; padding: 10px; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background: #218838; }
+    </style>
+</head>
+<body>
+    <h1>Formulario para Datos de Estación de Peaje</h1>
+    <form action="recuperaDatos.php" method="post">
+        <label for="nombreEstacion">Nombre de la Estación:</label>
+        <input type="text" id="nombreEstacion" name="nombreEstacion" required>
+
+        <label for="matriculaCamion">Matrícula Camión:</label>
+        <input type="text" id="matriculaCamion" name="matriculaCamion" required>
+        <label for="ejesCamion">Ejes Camión:</label>
+        <input type="number" id="ejesCamion" name="ejesCamion" required>
+
+        <label for="matriculaAuto">Matrícula Auto:</label>
+        <input type="text" id="matriculaAuto" name="matriculaAuto" required>
+        <label for="puertasAuto">Puertas Auto:</label>
+        <input type="number" id="puertasAuto" name="puertasAuto" required>
+
+        <label for="matriculaMoto">Matrícula Moto:</label>
+        <input type="text" id="matriculaMoto" name="matriculaMoto" required>
+        <label for="cilindradaMoto">Cilindrada Moto:</label>
+        <input type="number" id="cilindradaMoto" name="cilindradaMoto" required>
+
+        <button type="submit">Enviar Datos</button>
+    </form>
+</body>
+</html>

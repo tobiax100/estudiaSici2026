@@ -1,0 +1,43 @@
+
+ body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    background-color: #f5f7fa;
+    margin: 0;
+    padding: 20px;
+    color: #333;
+}
+        
+.contenedor {
+     max-width: 600px;
+     margin: 30px auto;
+     background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+        
+h1 {
+    color: #2c3e50;
+    text-align: center;
+    margin-bottom: 25px;
+    border-bottom: 2px solid #eee;
+    padding-bottom: 10px;
+}
+        
+.card-persona {
+    background-color: #f8f9fa;
+    border-left: 4px solid #3498db;
+    padding: 20px;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+        
+.dato-persona {
+    margin-bottom: 10px;
+    display: flex;
+}
+        
+
+        
+

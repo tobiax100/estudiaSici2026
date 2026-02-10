@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 8 - Pedido de Pizzas</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f4f4; }
+        form { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); max-width: 600px; margin: auto; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input { width: 100%; padding: 8px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px; }
+        button { background: #28a745; color: white; padding: 10px; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background: #218838; }
+    </style>
+</head>
+<body>
+    <h1>Formulario para Datos de Pedido de Pizzas</h1>
+    <form action="recuperaDatos.php" method="post">
+        <label for="numeroPedido">Número de Pedido:</label>
+        <input type="text" id="numeroPedido" name="numeroPedido" required>
+
+        <label for="nombrePizza1">Nombre Pizza 1:</label>
+        <input type="text" id="nombrePizza1" name="nombrePizza1" required>
+        <label for="ingrediente1Pizza1">Ingrediente 1 Pizza 1:</label>
+        <input type="text" id="ingrediente1Pizza1" name="ingrediente1Pizza1" required>
+        <label for="precioIng1Pizza1">Precio Ingrediente 1 Pizza 1:</label>
+        <input type="number" id="precioIng1Pizza1" name="precioIng1Pizza1" step="0.01" required>
+        <label for="ingrediente2Pizza1">Ingrediente 2 Pizza 1:</label>
+        <input type="text" id="ingrediente2Pizza1" name="ingrediente2Pizza1" required>
+        <label for="precioIng2Pizza1">Precio Ingrediente 2 Pizza 1:</label>
+        <input type="number" id="precioIng2Pizza1" name="precioIng2Pizza1" step="0.01" required>
+
+        <label for="nombrePizza2">Nombre Pizza 2:</label>
+        <input type="text" id="nombrePizza2" name="nombrePizza2" required>
+        <label for="ingrediente1Pizza2">Ingrediente 1 Pizza 2:</label>
+        <input type="text" id="ingrediente1Pizza2" name="ingrediente1Pizza2" required>
+        <label for="precioIng1Pizza2">Precio Ingrediente 1 Pizza 2:</label>
+        <input type="number" id="precioIng1Pizza2" name="precioIng1Pizza2" step="0.01" required>
+        <label for="ingrediente2Pizza2">Ingrediente 2 Pizza 2:</label>
+        <input type="text" id="ingrediente2Pizza2" name="ingrediente2Pizza2" required>
+        <label for="precioIng2Pizza2">Precio Ingrediente 2 Pizza 2:</label>
+        <input type="number" id="precioIng2Pizza2" name="precioIng2Pizza2" step="0.01" required>
+
+        <label for="nombrePizza3">Nombre Pizza 3:</label>
+        <input type="text" id="nombrePizza3" name="nombrePizza3" required>
+        <label for="ingrediente1Pizza3">Ingrediente 1 Pizza 3:</label>
+        <input type="text" id="ingrediente1Pizza3" name="ingrediente1Pizza3" required>
+        <label for="precioIng1Pizza3">Precio Ingrediente 1 Pizza 3:</label>
+        <input type="number" id="precioIng1Pizza3" name="precioIng1Pizza3" step="0.01" required>
+        <label for="ingrediente2Pizza3">Ingrediente 2 Pizza 3:</label>
+        <input type="text" id="ingrediente2Pizza3" name="ingrediente2Pizza3" required>
+        <label for="precioIng2Pizza3">Precio Ingrediente 2 Pizza 3:</label>
+        <input type="number" id="precioIng2Pizza3" name="precioIng2Pizza3" step="0.01" required>
+
+        <button type="submit">Enviar Datos</button>
+    </form>
+</body>
+</html>

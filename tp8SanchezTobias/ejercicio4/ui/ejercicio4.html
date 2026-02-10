@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio 4 - Biblioteca con Libros</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background-color: #f4f4f4; }
+        form { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); max-width: 600px; margin: auto; }
+        label { display: block; margin-bottom: 5px; font-weight: bold; }
+        input { width: 100%; padding: 8px; margin-bottom: 15px; border: 1px solid #ccc; border-radius: 4px; }
+        button { background: #28a745; color: white; padding: 10px; border: none; border-radius: 4px; cursor: pointer; }
+        button:hover { background: #218838; }
+    </style>
+</head>
+<body>
+    <h1>Formulario para Datos de Biblioteca y Libros</h1>
+    <form action="recuperaDatos.php" method="post">
+        <label for="nombreBiblioteca">Nombre de la Biblioteca:</label>
+        <input type="text" id="nombreBiblioteca" name="nombreBiblioteca" required>
+
+        <label for="tituloLibro1">Título Libro 1:</label>
+        <input type="text" id="tituloLibro1" name="tituloLibro1" required>
+        <label for="autorLibro1">Autor Libro 1:</label>
+        <input type="text" id="autorLibro1" name="autorLibro1" required>
+        <label for="isbnLibro1">ISBN Libro 1:</label>
+        <input type="text" id="isbnLibro1" name="isbnLibro1" required>
+        <label for="generoLibro1">Género Libro 1:</label>
+        <input type="text" id="generoLibro1" name="generoLibro1" required>
+
+        <label for="tituloLibro2">Título Libro 2:</label>
+        <input type="text" id="tituloLibro2" name="tituloLibro2" required>
+        <label for="autorLibro2">Autor Libro 2:</label>
+        <input type="text" id="autorLibro2" name="autorLibro2" required>
+        <label for="isbnLibro2">ISBN Libro 2:</label>
+        <input type="text" id="isbnLibro2" name="isbnLibro2" required>
+        <label for="generoLibro2">Género Libro 2:</label>
+        <input type="text" id="generoLibro2" name="generoLibro2" required>
+
+        <label for="tituloLibro3">Título Libro 3:</label>
+        <input type="text" id="tituloLibro3" name="tituloLibro3" required>
+        <label for="autorLibro3">Autor Libro 3:</label>
+        <input type="text" id="autorLibro3" name="autorLibro3" required>
+        <label for="isbnLibro3">ISBN Libro 3:</label>
+        <input type="text" id="isbnLibro3" name="isbnLibro3" required>
+        <label for="generoLibro3">Género Libro 3:</label>
+        <input type="text" id="generoLibro3" name="generoLibro3" required>
+
+        <button type="submit">Enviar Datos</button>
+    </form>
+</body>
+</html>
